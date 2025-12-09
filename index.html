@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Product Offer</title>
+    <style>
+        /* --- General Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- Header --- */
+        header {
+            background: #fff;
+            padding: 15px 5%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0056b3;
+        }
+
+        .btn-header {
+            background: #0056b3;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        /* --- Hero Section --- */
+        .hero-container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 40px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .features-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .features-list li::before {
+            content: "✔";
+            color: #27ae60;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* --- Lead Form Card --- */
+        .form-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-card h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0056b3;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .cta-button {
+            width: 100%;
+            padding: 15px;
+            background: #27ae60; /* Green for action */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #219150;
+        }
+
+        .terms {
+            font-size: 12px;
+            color: #777;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+
+        /* --- Mobile Responsive --- */
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+            .hero-container {
+                flex-direction: column-reverse; /* Form comes first on mobile */
+            }
+            .form-card {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">FinanceBrand</div>
+        <a href="#" class="btn-header">Contact Support</a>
+    </header>
+
+    <section class="hero-container">
+        
+        <div class="hero-text">
+            <h1>India's Best Credit Card with Zero Fees</h1>
+            <p>Get instant approval and exclusive rewards. Apply today and start saving on every transaction.</p>
+            
+            <ul class="features-list">
+                <li>Lifetime Free Credit Card</li>
+                <li>10% Cashback on Online Shopping</li>
+                <li>Complimentary Airport Lounge Access</li>
+                <li>Paperless & Instant KYC Process</li>
+            </ul>
+        </div>
+
+        <div class="form-card">
+            <h3>Check Eligibility Now</h3>
+            <form action="#">
+                <div class="form-group">
+                    <label>Full Name (as per PAN)</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" placeholder="98765 43210" required>
+                </div>
+                <div class="form-group">
+                    <label>Pincode</label>
+                    <input type="number" placeholder="e.g. 110001" required>
+                </div>
+                <button type="submit" class="cta-button">Apply Now &rarr;</button>
+                <p class="terms">By clicking, you agree to our Terms & Conditions.</p>
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 FinanceBrand Partner. All rights reserved.</p>
+    </footer>
+
+</body>
+  </html>
